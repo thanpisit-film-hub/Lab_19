@@ -11,11 +11,7 @@ import java.util.UUID;
 @AllArgsConstructor
 public class UserModel {
     private UUID userID;
-    private String userName;
-
-    //พวกนี้สร้างจาก AllArgsConstructor หน่้าตาประมาณนี้
-//    public UserModel(UUID userID, String username) {
-//        this.userID = userID;
-//        this.username = username;
-//    }
+    private String username;
+    private boolean online;
+    private boolean typing;
 }
